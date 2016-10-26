@@ -19,7 +19,7 @@ This project covers the improvement of this Bejeweled game in terms of UI modell
 
 
 Use Case Diagram:
-
+![Use-Case-Diagram](wiki/usecase.png)
  
 
 
